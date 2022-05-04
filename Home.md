@@ -29,8 +29,9 @@ Main Station
 * Breadboard
 
 Remote Station
-* Arduino Mega 260 comaptable with SD shield
+* Arduino Mega 2560 comaptable with SD shield
 * SD shield
+* LCD screen 3.5" TFT
 * LIS3DH 
 * Jumper cables 
 * Breadboard
