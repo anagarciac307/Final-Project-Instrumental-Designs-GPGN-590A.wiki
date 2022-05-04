@@ -17,3 +17,22 @@ Accelerometers are point sensors while DAS uses a distributed channel
 
 ![image](https://user-images.githubusercontent.com/44856601/166820499-a05d37a4-8695-4675-82cc-1ed6deba3aea.png)
 
+
+
+Materials needed:
+Main Station
+* Arduino Uno
+* ADS115
+* LIS3DH 
+* Jumper cables 
+* Breadboard
+
+Remote Station
+* Arduino Mega 260 comaptable with SD shield
+* SD shield
+* LIS3DH 
+* Jumper cables 
+* Breadboard
+* SD card
+
+
