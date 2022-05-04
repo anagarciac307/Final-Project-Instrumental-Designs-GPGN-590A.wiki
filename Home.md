@@ -20,6 +20,7 @@ Accelerometers are point sensors while DAS uses a distributed channel
 
 
 Materials needed:
+
 Main Station
 * Arduino Uno
 * ADS115
@@ -34,5 +35,20 @@ Remote Station
 * Jumper cables 
 * Breadboard
 * SD card
+
+The ADS 115 is used to amplify, improve and covert analog to digital with a 16-bot precission. 
+
+![image](https://user-images.githubusercontent.com/44856601/166824823-c21f27c3-ac4d-4d1e-8f61-f631902aea6f.jpeg)
+
+
+The LIS3DH accelerometer is used as it provides 3 axis measurements x, y and z directions and a sensitivity range of 2g/4g/8g/12g with frequency range from 1Hz to 5Kz.
+
+![image](https://user-images.githubusercontent.com/44856601/166824803-c592259a-2210-40f5-ab1e-23a3e7239568.png)
+
+
+
+
+
+
 
 
