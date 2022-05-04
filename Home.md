@@ -8,7 +8,7 @@ An accelerometer array was built with Arduino to:
 * use accelerometers data to process DAS data
 
 
-This two methods are compared as both are capable of detecting acoustic vibrations through a medium. The main difference are:
+These two methods are compared as both are capable of detecting acoustic vibrations through a medium. The main difference are:
 Accelerometers are point sensors while DAS uses a distributed channel
 
 
